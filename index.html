@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="John Doe's web development portfolio">
+  <title>John Doe | Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <!-- Header: Flexbox keeps the brand and navigation aligned. -->
+  <header class="site-header">
+    <a class="brand" href="#top">My Portfolio</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <!-- Hero: intro and CSS portrait sit side by side on wide screens. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, welcome to my portfolio</p>
+        <h1 id="hero-title">Hi, I am<br><span>Full Stack Developer</span></h1>
+        <p class="hero-note">Building modern web applications with the MERN stack.</p>
+        <a class="button-link" href="#projects">View my work</a>
+      </div>
+      <div class="portrait" role="img" aria-label="Illustration of a developer">
+        <div class="shoulders"></div><div class="neck"></div><div class="shirt"></div><div class="tie"></div>
+        <div class="head"><div class="hair"></div><div class="ear left"></div><div class="ear right"></div></div>
+      </div>
+    </section>
+    <section class="about section-block" id="about">
+      <h2>About Me</h2>
+      <p>Hello! My name is John Doe, and I am currently learning web development. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at KR Mangalam University, pursuing a B.Tech degree, and I am deeply interested in technology and coding. I love exploring new skills every day, and I always aim to improve my knowledge in the field of web development. With a hardworking and consistent mindset, I am determined to grow as a developer and build creative projects that make a real impact.</p>
+    </section>
+    <!-- CSS Grid arranges skill cards and adapts to smaller screens. -->
+    <section class="section-block" id="skills">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <article class="skill"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><strong>HTML</strong><span>Beginner</span></article>
+        <article class="skill"><span class="skill-icon" aria-hidden="true">{ }</span><strong>CSS</strong><span>Beginner</span></article>
+        <article class="skill"><span class="skill-icon" aria-hidden="true">JS</span><strong>JavaScript</strong><span>Learning</span></article>
+        <article class="skill"><span class="skill-icon" aria-hidden="true">⚛</span><strong>React</strong><span>Learning</span></article>
+        <article class="skill"><span class="skill-icon" aria-hidden="true">◉</span><strong>Node.js</strong><span>Learning</span></article>
+        <article class="skill"><span class="skill-icon" aria-hidden="true">▣</span><strong>Git &amp; GitHub</strong><span>Beginner</span></article>
+      </div>
+    </section>
+    <!-- Grid project cards lift slightly on hover. -->
+    <section class="section-block" id="projects">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <article class="project"><span class="project-number">01 / WEB DESIGN</span><h3>Portfolio Website</h3><p>A responsive personal page built with semantic HTML and modern CSS.</p><a href="#contact" aria-label="Ask me about the portfolio website">Ask about this project <span aria-hidden="true">→</span></a></article>
+        <article class="project"><span class="project-number">02 / MINI APP</span><h3>Study Planner</h3><p>A simple concept for organizing study sessions and weekly goals.</p><a href="#contact" aria-label="Ask me about the study planner">Ask about this project <span aria-hidden="true">→</span></a></article>
+        <article class="project"><span class="project-number">03 / UI CONCEPT</span><h3>Campus Guide</h3><p>A student-friendly guide concept for finding useful campus information.</p><a href="#contact" aria-label="Ask me about the campus guide">Ask about this project <span aria-hidden="true">→</span></a></article>
+      </div>
+    </section>
+    <section class="section-block" id="contact">
+      <h2>Contact Me</h2>
+      <p class="section-intro">Have a question or an idea? Send me a message.</p>
+      <form class="contact-form" action="#" method="get">
+        <label for="name">Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message" rows="4" required></textarea>
+        <button type="submit">Send message <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <span>© 2025 John Doe. All rights reserved.</span>
+    <nav aria-label="Footer navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>
